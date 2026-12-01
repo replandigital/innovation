@@ -103,7 +103,7 @@ h1,h2,h3,h4{margin:0;line-height:1.35}
 .svc-script{font:600 30px/1.15 "Caveat",cursive;color:var(--navy);direction:ltr;transform:rotate(-12deg);text-align:left;order:2}
 
 /* stats */
-.stats{background:linear-gradient(90deg,rgba(7,42,92,.96) 70%,rgba(7,42,92,.55)),url(../img/grad.webp) left center/auto 100% no-repeat,var(--navy-d);color:#fff;padding-block:40px}
+.stats{background:linear-gradient(90deg,rgba(7,42,92,.97) 62%,rgba(7,42,92,.6)),url(https://images.unsplash.com/photo-1525921429624-479b6a26d84d?auto=format&fit=crop&w=900&q=80) left center/cover no-repeat,var(--navy-d);color:#fff;padding-block:40px}
 .stats-in{display:grid;grid-template-columns:repeat(4,1fr)}
 .stat{display:flex;align-items:center;justify-content:center;gap:16px;padding:10px 0}
 .stat+.stat{border-inline-start:1px solid rgba(255,255,255,.18)}
