@@ -233,3 +233,26 @@ h1,h2,h3,h4{margin:0;line-height:1.35}
   .slide p{font-size:17px;margin:12px 0 22px}.hero-btns .btn{height:54px;flex:1;justify-content:center}
   .hero-ctrl{bottom:28px}
 }
+
+/* ---- modern pass: framed photo hero, glass numbers, softer header ---- */
+.tb{display:none}
+.hd{border-bottom:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px)}
+.nav a.is-on::after{display:none}.nav a{padding:9px 16px;height:auto;border-radius:999px}.nav{gap:2px;align-items:center}.nav a.is-on{background:var(--sky)}
+.hero{margin:0 16px;height:clamp(560px,calc(100vh - 118px),720px);border-radius:32px}
+.slide{align-items:flex-start;padding-top:clamp(56px,9vh,96px)}
+.slide.rdy{background-image:linear-gradient(180deg,rgba(5,25,58,.82) 0%,rgba(5,25,58,.42) 46%,rgba(5,25,58,0) 72%),var(--d);background-position:center 78%}
+.slide-in{text-align:center}.slide h1,.slide .h1{font-size:clamp(40px,5.2vw,74px);font-weight:900;line-height:1.16;letter-spacing:-.5px;max-width:none}
+.slide p{margin:14px auto 26px;max-width:560px}.hero-btns{justify-content:center}.hero-btns .btn{height:54px;padding-inline:28px;border-radius:999px}
+.hero-ctrl{top:auto;bottom:34px;left:34px;transform:none;flex-direction:row}.hero-cnt{display:none}
+.hero-ctrl button{width:48px;height:48px;background:rgba(5,25,58,.45);border-color:rgba(255,255,255,.5)}
+.hero-nums{position:absolute;right:28px;bottom:28px;display:flex;background:rgba(255,255,255,.94);color:var(--navy);border-radius:22px;padding:16px 8px}
+.hero-nums div{padding:0 24px;text-align:center}.hero-nums div+div{border-inline-start:1px solid #d8e3f3}
+.hero-nums b{display:block;font-size:30px;font-weight:900;line-height:1.2}.hero-nums small{font-size:13px;color:#4c5f7d;font-weight:600}
+@media (max-width:640px){
+  .hero{margin:0 10px;min-height:0;height:760px;border-radius:28px}
+  .slide{align-items:flex-start;padding:40px 0 0}
+  .slide.rdy{background-image:linear-gradient(180deg,rgba(5,25,58,.9) 0%,rgba(5,25,58,.6) 44%,rgba(5,25,58,0) 74%),var(--m);background-position:46% 100%}
+  .slide h1,.slide .h1{font-size:clamp(38px,10.2vw,50px)}.slide p{font-size:16.5px;margin:12px auto 22px;padding-inline:8px}
+  .hero-btns{padding-inline:12px}.hero-ctrl{display:none}
+  .hero-nums{inset-inline:14px;bottom:14px;padding:16px 4px;border-radius:20px}.hero-nums div{flex:1;padding:0 6px}.hero-nums b{font-size:28px}.hero-nums small{font-size:12.5px}
+}
