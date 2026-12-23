@@ -64,6 +64,8 @@ h1,h2,h3,h4{margin:0;line-height:1.35}
 .hero{position:relative;height:clamp(440px,62vh,560px);background:var(--navy-dd);overflow:hidden;color:#fff}
 .slide{position:absolute;inset:0;background-position:center;background-size:cover;opacity:0;transition:opacity .9s ease;display:flex;align-items:center}
 .slide.is-on{opacity:1}
+.slide.rdy{background-image:linear-gradient(270deg,rgba(5,25,58,.88) 0%,rgba(5,25,58,.62) 45%,rgba(5,25,58,.15) 100%),var(--d)}
+@media (max-width:640px){.slide.rdy{background-image:linear-gradient(270deg,rgba(5,25,58,.88) 0%,rgba(5,25,58,.62) 45%,rgba(5,25,58,.15) 100%),var(--m)}}
 .slide-in{width:100%}
 .slide h1,.slide .h1{font-size:clamp(30px,4.6vw,48px);font-weight:800;max-width:640px}
 .slide p{font-size:clamp(16px,1.6vw,19px);max-width:520px;color:#e2eaf8;margin:16px 0 30px}

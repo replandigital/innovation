@@ -52,6 +52,7 @@ modal.addEventListener('click', e => { if (e.target === modal) modal.close(); })
 
 /* ---------- hero slider ---------- */
 const slides = $$('.slide');
+addEventListener('load', () => setTimeout(() => slides.forEach(s => s.classList.add('rdy')), 1500));
 let cur = 0, timer;
 const go = i => {
   cur = (i + slides.length) % slides.length;
