@@ -224,3 +224,12 @@ h1,h2,h3,h4{margin:0;line-height:1.35}
 
 /* readable text contrast */
 .about-card>small{color:#3a68b0}
+
+/* phones: tall photo hero with the text at the bottom */
+@media (max-width:560px){
+  .hero{min-height:760px}.slide{align-items:flex-end;padding:0 0 104px}
+  .slide.rdy{background-image:linear-gradient(180deg,rgba(5,25,58,.25) 0%,rgba(5,25,58,.05) 30%,rgba(5,25,58,.86) 66%,#05193a 100%),var(--m)}
+  .slide h1,.slide .h1{font-size:clamp(40px,10.8vw,54px);font-weight:900;line-height:1.18}
+  .slide p{font-size:17px;margin:12px 0 22px}.hero-btns .btn{height:54px;flex:1;justify-content:center}
+  .hero-ctrl{bottom:28px}
+}
