@@ -256,3 +256,4 @@ h1,h2,h3,h4{margin:0;line-height:1.35}
   .hero-btns{padding-inline:12px}.hero-ctrl{display:none}
   .hero-nums{inset-inline:14px;bottom:14px;padding:16px 4px;border-radius:20px}.hero-nums div{flex:1;padding:0 6px}.hero-nums b{font-size:28px}.hero-nums small{font-size:12.5px}
 }
+.slide p{max-width:760px}

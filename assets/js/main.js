@@ -29,9 +29,9 @@ $$('[data-rail]').forEach(b => b.addEventListener('click', () =>
 
 /* ---------- news ---------- */
 const NEWS = [
-  ['https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80', '28 يوليو 2024', 'ندوة تعريفية حول الدراسة في كندا'],
-  ['https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&w=800&q=80', '5 أغسطس 2024', 'منح دراسية جديدة للطلاب المصريين في الخارج'],
-  ['https://images.unsplash.com/photo-1741637335289-c99652d3155f?auto=format&fit=crop&w=800&q=80', '12 أغسطس 2024', 'فتح باب التقديم للجامعات الخاصة للعام 2024 - 2025'],
+  ['https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80', '28 يوليو 2026', 'ندوة تعريفية حول الدراسة في كندا'],
+  ['https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&fit=crop&w=800&q=80', '5 أغسطس 2026', 'منح دراسية جديدة للطلاب المصريين في الخارج'],
+  ['https://images.unsplash.com/photo-1741637335289-c99652d3155f?auto=format&fit=crop&w=800&q=80', '12 أغسطس 2026', 'فتح باب التقديم للجامعات الخاصة للعام 2026 - 2027'],
 ];
 $('#newsGrid').innerHTML = NEWS.map(([img, d, t]) =>
   `<article class="nw rv"><div class="nw-img"><img src="${img}" alt="" loading="lazy"></div><div class="nw-b"><time>${d}</time><h3>${t}</h3><a href="#news" class="lnk">اقرأ المزيد<svg class="ic"><use href="#i-arrow"/></svg></a></div></article>`).join('');
