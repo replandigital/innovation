@@ -13,7 +13,7 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap"></noscript>
 <link rel="preload" as="image" fetchpriority="high" media="(max-width: 640px)" href="https://images.unsplash.com/photo-1743371730303-db8be3bef8dc?auto=format&fit=crop&w=800&q=60">
 <link rel="preload" as="image" fetchpriority="high" media="(min-width: 641px)" href="https://images.unsplash.com/photo-1743371730303-db8be3bef8dc?auto=format&fit=crop&w=1600&q=75">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261223">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -225,9 +225,9 @@
         <a href="#" aria-label="لينكدإن"><svg class="ic"><use href="#i-in"/></svg></a>
       </div>
     </div>
-    <div><h4>روابط سريعة</h4><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#unis">الجامعات</a><a href="#news">الأخبار</a><a href="#contact">تواصل معنا</a></div>
-    <div><h4>خدماتنا</h4><a href="#services">الجامعات الحكومية</a><a href="#services">الجامعات الخاصة</a><a href="#services">المنح الدراسية</a><a href="#services">الدراسة في الخارج</a><a href="#services">التدريب والتأهيل</a><a href="#services">الاستشارات التعليمية</a></div>
-    <div><h4>تواصل معنا</h4>
+    <div><h4 role="heading" aria-level="2">روابط سريعة</h4><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#unis">الجامعات</a><a href="#news">الأخبار</a><a href="#contact">تواصل معنا</a></div>
+    <div><h4 role="heading" aria-level="2">خدماتنا</h4><a href="#services">الجامعات الحكومية</a><a href="#services">الجامعات الخاصة</a><a href="#services">المنح الدراسية</a><a href="#services">الدراسة في الخارج</a><a href="#services">التدريب والتأهيل</a><a href="#services">الاستشارات التعليمية</a></div>
+    <div><h4 role="heading" aria-level="2">تواصل معنا</h4>
       <p><svg class="ic"><use href="#i-pin"/></svg>القاهرة، مصر</p>
       <p><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">+20 123 456 7890</span></p>
       <p><svg class="ic"><use href="#i-mail"/></svg><span dir="ltr">info@innovation-edu.com</span></p>
@@ -251,6 +251,7 @@
 <dialog class="modal" id="modal"></dialog>
 <button class="totop" id="totop" aria-label="للأعلى"><svg class="ic"><use href="#i-up"/></svg></button>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261223"></script>
+<script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>

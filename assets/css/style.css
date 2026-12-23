@@ -221,3 +221,6 @@ h1,h2,h3,h4{margin:0;line-height:1.35}
   .news-grid,.row{grid-template-columns:1fr}.row{gap:0}
   .ft-in{grid-template-columns:1fr}
 }
+
+/* readable text contrast */
+.about-card>small{color:#3a68b0}
